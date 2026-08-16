@@ -1,0 +1,26 @@
+BARANGAYINFRA - START HERE
+
+OPTION 1 (NO NODE.JS REQUIRED):
+Double-click OPEN WEBSITE.bat
+
+If Windows blocks the batch file:
+1. Open index.html directly in Chrome.
+2. Or open the folder in VS Code and use Live Server.
+
+OPTION 2 (NODE.JS):
+Double-click START SERVER.bat
+Then open http://localhost:3000
+
+PLATFORM ADMIN:
+Open platform-admin.html
+Demo account:
+Email: owner@barangayinfra.local
+Password: Owner@12345
+
+BARANGAY ADMIN DEMO:
+Email: admin@malibago.barangayinfra.local
+Password: Admin@12345
+
+CITIZEN DEMO:
+Email: citizen@demo.local
+Password: Citizen@123
